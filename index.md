@@ -1,6 +1,6 @@
 # Privacy Policy – Starflect
 
-Last updated: December 21, 2026 · [Türkçe](tr)
+Last updated: December 25, 2026 · [Türkçe](tr)
 
 This policy applies to the app "Starflect" (Android and iOS; identifier com.havatronik.starflect) published by Havatronik, Turkey. Contact: havatronikapp@gmail.com
 
@@ -18,29 +18,35 @@ The app shows ads: interstitial ads between levels and optional rewarded video a
 
 Where required (for example in the EEA, UK and Switzerland), you are asked for consent before ads are requested, and you can change your choice in the app's Settings. On iOS, the advertising identifier is used only if you allow tracking when iOS asks; you can change this in iOS Settings > Privacy & Security > Tracking. On Android you can reset or delete your advertising ID in Android settings.
 
+## Anonymous game statistics (Google Analytics for Firebase)
+
+To find levels that are boring or unfair, the app can send anonymous game statistics: the level number and version, whether it was started, finished, restarted or left, the number of moves, undos, restarts and hints, the time spent and the stars earned. We do not send your name, email or advertising ID with them. Google also processes a random app-instance identifier, basic device and app information, and your IP address to estimate an approximate region.
+
+In the EEA, the UK and Switzerland these statistics are off unless you turn them on. Elsewhere they are on, and the first screen of the app tells you so. You can turn them on or off at any time in Settings > Privacy > “Anonymous game statistics”. They are not used for advertising.
+
 ## In-app purchases
 
 The app offers optional purchases: removing forced ads and hint packs. Payments are processed by Google Play or the Apple App Store; we never receive your card details. We do not run a purchase server; the store confirms your purchase to the app on your device.
 
 ## Internet connection
 
-The app uses the internet to load ads and to complete store purchases. Without an internet connection you can play, but ad-based hints and purchases are not available.
+The app uses the internet to load ads, to complete store purchases and to send game statistics. Without an internet connection you can play, but ad-based hints and purchases are not available.
 
 ## What we do not do
 
-We do not use analytics or crash-reporting services in the app, we do not sell your data, and we do not build advertising profiles ourselves.
+We do not use crash-reporting services in the app, we do not sell your data, and we do not build advertising profiles ourselves.
 
 ## Legal bases
 
-Consent (personalised advertising), performance of a contract (purchases) and legitimate interests (running the app, fraud prevention).
+Consent (personalised advertising; game statistics in the EEA, UK and Switzerland), performance of a contract (purchases) and legitimate interests (running and improving the app, fraud prevention).
 
 ## Retention, transfers and security
 
-Google may process advertising data outside your country, including in the United States. Data sent over the internet is encrypted in transit. We keep no personal data of our own, so there is nothing for us to retain.
+Google may process advertising data and game statistics outside your country, including in the United States. Data sent over the internet is encrypted in transit. We keep no database of our own. Google Analytics keeps event-level game statistics for no longer than 14 months.
 
 ## Your rights
 
-Under laws such as the GDPR and Turkey's KVKK you may ask to access, correct or delete your personal data, or object to its processing. Because we keep no personal data about you, requests mostly concern the advertising partner; you can also email havatronikapp@gmail.com and we will help. For purchase questions, include your Google Play or Apple order number. You may also complain to your data protection authority.
+Under laws such as the GDPR and Turkey's KVKK you may ask to access, correct or delete your personal data, or object to its processing. Because game statistics are not linked to your name or email, requests mostly concern Google; you can also email havatronikapp@gmail.com and we will help. For purchase questions, include your Google Play or Apple order number. You may also complain to your data protection authority.
 
 ## Children
 
