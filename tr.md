@@ -1,6 +1,6 @@
 # Gizlilik Politikası – Starflect
 
-Son güncelleme: 25 Aralık 2026 · [English](./)
+Son güncelleme: 26 Aralık 2026 · [English](./)
 
 Bu politika, Havatronik (Türkiye) tarafından yayımlanan "Starflect" uygulaması (Android ve iOS; kimlik: com.havatronik.starflect) için geçerlidir. İletişim: havatronikapp@gmail.com
 
@@ -14,15 +14,15 @@ Hesap açman gerekmez. Uygulama adını, e-postanı, rehberini, fotoğrafların�
 
 ## Reklamlar (Google AdMob)
 
-Uygulama reklam gösterir: bölümler arasında geçiş reklamları ve sana ipucu kazandıran isteğe bağlı ödüllü video reklamlar. Google'ın AdMob SDK'sı IP adresini (genel konumu tahmin etmek için kullanılabilir), uygulama etkileşimlerini, tanılama bilgilerini ve reklam kimliği gibi cihaz tanımlayıcılarını toplar ve paylaşır. Bunlar reklam, analiz ve sahtekârlığı önleme için kullanılır. Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
+Uygulama reklam gösterir: bölümler arasında geçiş reklamları ve sana ipucu kazandıran isteğe bağlı ödüllü video reklamlar. Google'ın AdMob SDK'sı IP adresini (genel konumu tahmin etmek için kullanılabilir), uygulama etkileşimlerini, gördüğün reklamlara ilişkin bilgileri, tanılama bilgilerini (SDK çökme ve performans verileri dahil) ve reklam kimliği gibi cihaz tanımlayıcılarını toplar ve paylaşır. Bunlar reklam, analiz ve sahtekârlığı önleme için kullanılır. Bkz. https://policies.google.com/privacy ve https://policies.google.com/technologies/partner-sites
 
-Gerektiğinde (örneğin AEA, Birleşik Krallık ve İsviçre'de) reklam istenmeden önce onayın sorulur ve seçimini uygulamanın Ayarlar bölümünden değiştirebilirsin. iOS'ta reklam kimliği yalnızca iOS sorduğunda takibe izin verirsen kullanılır; bunu iOS Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsin. Android'de reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
+Gerektiğinde (örneğin AEA, Birleşik Krallık ve İsviçre'de) reklam istenmeden önce onayın sorulur ve seçimini uygulamada Ayarlar > Gizlilik politikası > Reklam gizlilik seçenekleri bölümünden değiştirebilirsin. iOS'ta reklam kimliği yalnızca iOS sorduğunda takibe izin verirsen kullanılır; bunu iOS Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsin. Android'de reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
 
 ## İsimsiz oyun istatistiği (Google Analytics for Firebase)
 
-Sıkıcı veya haksız bölümleri bulabilmek için uygulama isimsiz oyun istatistiği gönderebilir: bölüm numarası ve sürümü, bölümün başlatılması, bitirilmesi, baştan başlatılması veya bırakılması, hamle, geri alma, baştan başlama ve ipucu sayısı, geçen süre ve kazanılan yıldız. Bunlarla birlikte adını, e-postanı veya reklam kimliğini göndermeyiz. Google ayrıca rastgele bir uygulama kimliğini, temel cihaz ve uygulama bilgilerini ve yaklaşık bölgeyi tahmin etmek için IP adresini işler.
+Sıkıcı veya haksız bölümleri bulabilmek için uygulama isimsiz oyun istatistiği gönderebilir: bölüm numarası ve sürümü, bölümün başlatılması, bitirilmesi, baştan başlatılması veya bırakılması, hamle, geri alma, baştan başlama ve ipucu sayısı, geçen süre ve kazanılan yıldız. Bunlarla birlikte adını, e-postanı veya reklam kimliğini göndermeyiz. Google ayrıca rastgele bir uygulama kimliğini, temel cihaz ve uygulama bilgilerini ve yaklaşık bölgeyi tahmin etmek için IP adresini işler. Uygulamanın açılması, oturumlar, güncellemeler ve tamamlanan uygulama içi satın alımlar (ürün ve fiyat; kart bilgisi asla) gibi otomatik olayları da kaydedebilir.
 
-AEA, Birleşik Krallık ve İsviçre’de bu istatistik, sen açmadıkça kapalıdır. Diğer ülkelerde açıktır ve uygulamanın ilk ekranında bu belirtilir. İstediğin zaman Ayarlar > Gizlilik > “İsimsiz oyun istatistiği” bölümünden açıp kapatabilirsin. Reklam için kullanılmaz.
+AEA, Birleşik Krallık ve İsviçre’de bu istatistik, sen açmadıkça kapalıdır. Diğer ülkelerde varsayılan olarak açıktır; uygulamanın ilk ekranında bu politikaya bağlantı verilir. İstediğin zaman Ayarlar > Gizlilik politikası > “İsimsiz oyun istatistiği” bölümünden açıp kapatabilirsin. Reklam için kullanılmaz.
 
 ## Uygulama içi satın alımlar
 
@@ -34,7 +34,7 @@ Uygulama, reklamları yüklemek, mağaza satın alımlarını tamamlamak ve oyun
 
 ## Yapmadıklarımız
 
-Uygulamada çökme raporlama hizmeti kullanmayız, verilerini satmayız ve kendimiz reklam profili oluşturmayız.
+Uygulamaya ayrı bir çökme raporlama hizmeti eklemeyiz, verilerini satmayız ve kendimiz reklam profili oluşturmayız.
 
 ## Hukuki dayanaklar
 

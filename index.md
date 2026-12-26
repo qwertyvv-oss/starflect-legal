@@ -1,6 +1,6 @@
 # Privacy Policy – Starflect
 
-Last updated: December 25, 2026 · [Türkçe](tr)
+Last updated: December 26, 2026 · [Türkçe](tr)
 
 This policy applies to the app "Starflect" (Android and iOS; identifier com.havatronik.starflect) published by Havatronik, Turkey. Contact: havatronikapp@gmail.com
 
@@ -14,15 +14,15 @@ You do not need an account. The app does not ask for your name, email, contacts,
 
 ## Advertising (Google AdMob)
 
-The app shows ads: interstitial ads between levels and optional rewarded video ads that give you a hint. Google's AdMob SDK collects and shares your IP address (which may be used to estimate general location), app interactions, diagnostic information and device identifiers such as the advertising ID. It is used for advertising, analytics and fraud prevention. See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
+The app shows ads: interstitial ads between levels and optional rewarded video ads that give you a hint. Google's AdMob SDK collects and shares your IP address (which may be used to estimate general location), app interactions, information about the ads you see, diagnostic information (including SDK crash and performance data) and device identifiers such as the advertising ID. It is used for advertising, analytics and fraud prevention. See https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
 
-Where required (for example in the EEA, UK and Switzerland), you are asked for consent before ads are requested, and you can change your choice in the app's Settings. On iOS, the advertising identifier is used only if you allow tracking when iOS asks; you can change this in iOS Settings > Privacy & Security > Tracking. On Android you can reset or delete your advertising ID in Android settings.
+Where required (for example in the EEA, UK and Switzerland), you are asked for consent before ads are requested, and you can change your choice in the app under Settings > Privacy policy > Ad privacy options. On iOS, the advertising identifier is used only if you allow tracking when iOS asks; you can change this in iOS Settings > Privacy & Security > Tracking. On Android you can reset or delete your advertising ID in Android settings.
 
 ## Anonymous game statistics (Google Analytics for Firebase)
 
-To find levels that are boring or unfair, the app can send anonymous game statistics: the level number and version, whether it was started, finished, restarted or left, the number of moves, undos, restarts and hints, the time spent and the stars earned. We do not send your name, email or advertising ID with them. Google also processes a random app-instance identifier, basic device and app information, and your IP address to estimate an approximate region.
+To find levels that are boring or unfair, the app can send anonymous game statistics: the level number and version, whether it was started, finished, restarted or left, the number of moves, undos, restarts and hints, the time spent and the stars earned. We do not send your name, email or advertising ID with them. Google also processes a random app-instance identifier, basic device and app information, and your IP address to estimate an approximate region. It may also record automatic events such as app opens, sessions, updates and completed in-app purchases (product and price, never card details).
 
-In the EEA, the UK and Switzerland these statistics are off unless you turn them on. Elsewhere they are on, and the first screen of the app tells you so. You can turn them on or off at any time in Settings > Privacy > “Anonymous game statistics”. They are not used for advertising.
+In the EEA, the UK and Switzerland these statistics are off unless you turn them on. Elsewhere they are on by default; the first screen of the app links to this policy. You can turn them on or off at any time in Settings > Privacy policy > “Anonymous game stats”. They are not used for advertising.
 
 ## In-app purchases
 
@@ -34,7 +34,7 @@ The app uses the internet to load ads, to complete store purchases and to send g
 
 ## What we do not do
 
-We do not use crash-reporting services in the app, we do not sell your data, and we do not build advertising profiles ourselves.
+We do not add a separate crash-reporting service to the app, we do not sell your data, and we do not build advertising profiles ourselves.
 
 ## Legal bases
 
